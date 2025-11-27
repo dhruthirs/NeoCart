@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Shopping Trolley Billing</title>
+  <link rel="stylesheet" href="style.css"
+</head>
+<body>
+  <header>
+    <div style="display:flex;align-items:center;">
+      <img src="https://img.icons8.com/color/96/shopping-cart.png" alt="logo"/>
+      <h1>Smart Trolley Billing</h1>
+    </div>
+    <div id="dateTime"></div>
+  </header>
+
+  <div class="container">
+    <h2>Itemized Bill</h2>
+    <table id="billTable">
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Price (₹)</th>
+          <th>Qty</th>
+          <th>Total (₹)</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <div class="summary">
+      <p id="totalItems">Total Items: 0</p>
+      <p id="totalAmount">Total Amount: ₹0</p>
+    </div>
+
+    <div class="btns">
+      <button class="print" onclick="printBill()">🖨 Print Bill</button>
+      <button class="reset" onclick="resetBill()">♻ Reset</button>
+    </div>
+  </div>
+
+  <footer>
+    Smart Shopping Trolley © 2025 | Powered by RFID + Blynk
+  </footer>
+  
+  <script src="script.js"></script>
+</body>
+</html>
